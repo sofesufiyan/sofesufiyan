@@ -1,4 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mohammed Sufiyan 👋
+
+🎓 B.Tech AIML Student  
+💻 Learning Python, DBMS & SQL  
+📚 Interested in Artificial Intelligence and Technology  
+🚀 Currently improving coding and problem-solving skills
+
+## Skills
+- Python (Beginner)
+- DBMS
+- SQL Basics
+- Problem Solving
+
+## Certifications
+- HackerRank Python (Basic)
+- Participation in AIML Events at JBIET
 
 <!--
 **sofesufiyan/sofesufiyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
