@@ -1,31 +1,22 @@
-# Hi, I'm Mohammed Sufiyan 👋
+<div align="center">
 
-🎓 B.Tech AIML Student  
-💻 Learning Python, DBMS & SQL  
-📚 Interested in Artificial Intelligence and Technology  
-🚀 Currently improving coding and problem-solving skills
+# Hi 👋, I'm Mohammed Sufiyan
 
-## Skills
-- Python (Beginner)
-- DBMS
-- SQL Basics
-- Problem Solving
+### 🚀 AI/ML Student | Full Stack AI Developer | Building Intelligent AI Applications
 
-## Certifications
-- HackerRank Python (Basic)
-- Participation in AIML Events at JBIET
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Full+Stack+AI+Developer;React+%7C+FastAPI+%7C+Python+%7C+Gemini+AI;Always+Learning+New+Technologies" />
 
-<!--
-**sofesufiyan/sofesufiyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 B.Tech Artificial Intelligence & Machine Learning Student
+- 🤖 Building AI-powered applications using React, FastAPI & Gemini AI
+- 🚀 Creator of **CareerPilot AI**
+- 🌱 Currently learning AI Agents, MCP & Google ADK
+- 💼 Open to AI/ML & Full Stack Internship Opportunities
+- ⚡ Passionate about solving real-world problems using Artificial Intelligence
+
+---
