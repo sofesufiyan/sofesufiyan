@@ -20,3 +20,50 @@
 - ⚡ Passionate about solving real-world problems using Artificial Intelligence
 
 ---
+---
+
+# 🛠️ Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,react,fastapi,firebase,git,github,vscode,html,css,javascript,vite" />
+
+</p>
+
+---
+
+# 🚀 Featured Project
+
+## 🎯 CareerPilot AI
+
+> AI-powered Career Guidance Platform built with React, FastAPI and Google Gemini AI.
+
+### ✨ Features
+
+- 📄 Resume Analysis
+- 🤖 AI Career Mentor
+- 🎯 Skill Gap Analysis
+- 🛣️ Learning Roadmaps
+- 💼 AI Interview Coach
+- 📊 ATS Resume Scoring
+
+🔗 **Repository**
+
+https://github.com/sofesufiyan/CareerPilot-AI
+
+🌐 **Live Demo**
+
+https://carrer-pilot-ai-red.vercel.app
+
+---
+
+# 📜 Certifications
+
+- 🏆 Python (Basic) – HackerRank
+- 🏆 EF SET English Certificate (B2 Upper Intermediate)
+- 🏆 FlowZint AI Hackathon
+- 🏆 CampusCrew 100K Milestone Honor
+- 🏆 Code Crackdown – Amity University
+- 🏆 Student Orientation Program – JSW Cement
+
+---
