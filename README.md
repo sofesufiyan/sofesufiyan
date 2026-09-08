@@ -10,18 +10,6 @@
 
 ---
 
-## 👨‍💻 About Me
-
-- 🎓 B.Tech Artificial Intelligence & Machine Learning Student
-- 🤖 Building AI-powered applications using React, FastAPI & Gemini AI
-- 🚀 Creator of **CareerPilot AI**
-- 🌱 Currently learning AI Agents, MCP & Google ADK
-- 💼 Open to AI/ML & Full Stack Internship Opportunities
-- ⚡ Passionate about solving real-world problems using Artificial Intelligence
-
----
----
-
 # 🛠️ Tech Stack
 
 <p align="center">
@@ -64,6 +52,42 @@ https://carrer-pilot-ai-red.vercel.app
 - 🏆 FlowZint AI Hackathon
 - 🏆 CampusCrew 100K Milestone Honor
 - 🏆 Code Crackdown – Amity University
-- 🏆 Student Orientation Program – JSW Cement
+---
+
+# 🤝 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/mohammed-sufiyan-378696290">
+<img src="https://img.shields.io/badge/LinkedIn-Mohammed%20Sufiyan-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:Sofesufiyan2799@gmail.com">
+<img src="https://img.shields.io/badge/Email-Sofesufiyan-red?style=for-the-badge&logo=gmail" />
+</a>
+
+<a href="https://github.com/sofesufiyan">
+<img src="https://img.shields.io/badge/GitHub-sofesufiyan-black?style=for-the-badge&logo=github" />
+</a>
+
+</p>
+
+---
+# 📚 Currently Learning
+
+- 🤖 Generative AI & AI Agents
+- 🧠 Machine Learning & Artificial Intelligence
+- ⚡ FastAPI & AI Application Development
+- 🔌 MCP & Google ADK
+- 🐍 Python & Problem Solving
+
+---
+# 🎯 2026 Goals
+
+- 🚀 Build production-ready AI applications
+- 🤖 Deepen my skills in Generative AI & AI Agents
+- 🧠 Strengthen Python, Machine Learning & problem-solving fundamentals
+- 🌐 Contribute to open-source AI projects
+- 💼 Secure an AI/ML or Full-Stack AI internship
 
 ---
